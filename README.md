@@ -6,17 +6,17 @@ A responsive coffee shop website for Kabul Coffee. Browse the menu, learn about 
 
 ## Screenshots
 
-### Home ![Screenshot](src/assets/screenshots/home.png)
+### Home ![Screenshot](/src/assets/screenshots/home.png)
 
-### Menu ![Screenshot](src/assets/screenshots/menu.png)
+### Menu ![Screenshot](/src/assets/screenshots/menu.png)
 
-### Journal ![Screenshot](src/assets/screenshots/blog.png)
+### Journal ![Screenshot](/src/assets/screenshots/blog.png)
 
-### Home landing page ![Screenshot](src/assets/screenshots/homeLandingPage.png)
+### Home landing page ![Screenshot](/src/assets/screenshots/homeLandingPage.png)
 
-### Reserve ![Screenshot](src/assets/screenshots/homeLandingPage.png)
+### Reserve ![Screenshot](/src/assets/screenshots/homeLandingPage.png)
 
-### Cart ![Screenshot](src/assets/screenshots/cart.png)
+### Cart ![Screenshot](/src/assets/screenshots/cart.png)
 
 ## Features
 
