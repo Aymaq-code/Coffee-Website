@@ -4,8 +4,10 @@ import { useCart } from "../context/CartContext";
 import Navigation from "../layouts/Navigation";
 import Footer from "../layouts/Footer";
 import Button from "../components/Buttom";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function CartPage() {
+  const { registerOnce } = useAnimation();
   const { user, isAuthenticated, logout } = useAuth();
 
   const navigate = useNavigate();
@@ -21,7 +23,7 @@ export default function CartPage() {
     <main className="cartPage">
       <Navigation />
       <div className="container">
-        <div className="cartPage__contents">
+        <div className="cartPage__contents scroll-reveal" ref={registerOnce}>
           <div className="cartPage__contents-user">
             {isAuthenticated ? (
               <>

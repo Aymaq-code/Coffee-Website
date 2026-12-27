@@ -1,3 +1,5 @@
+@use "../sass/abstracts" as *;
+
 // Buttons Base Styles
 .btn {
   border: none;
@@ -105,21 +107,29 @@
 
 // Order Button
 .orderBtn {
+  all: unset;
   width: 5rem;
   height: 5rem;
   padding: 0;
+  color: $coffee-primary-dark;
+  font-weight: 600;
+  font-size: 1.6rem;
   background: transparent;
+  cursor: pointer;
+  box-shadow: none;
+  opacity: 1;
   position: absolute;
   right: 10px;
   bottom: 0;
+  transition: all ease 0.3s;
+
   animation: fade-right 0.5s ease;
   animation-timeline: view();
   animation-range: entry 0% cover 30%;
 
-  & img {
-    width: 60%;
-    height: 60%;
-    transition: transform 0.3s ease;
+  &:hover {
+    color: $coffee-accent-cream;
+    transform: scale(1.1);
   }
 
   &:hover:not(:disabled) {

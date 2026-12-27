@@ -6,8 +6,10 @@ import Navigation from "../layouts/Navigation";
 import GOOGLE from "../assets/images/payment/googlePay.png";
 import APPLE from "../assets/images/payment/applePay.png";
 import PAYPAL from "../assets/images/payment/paypal.png";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function PaymentPage() {
+  const { registerOnce } = useAnimation();
   const { cart } = useCart();
   const totalAmount = cart.reduce(
     (sum, item) => sum + item.price * item.quantity,
@@ -18,7 +20,7 @@ export default function PaymentPage() {
     <main className="paymentPage">
       <Navigation />
       <div className="container">
-        <div className="paymentPage__contents">
+        <div className="paymentPage__contents scroll-reveal" ref={registerOnce}>
           <div className="paymentPage__contents--box">
             <h3>Payment details</h3>
             <div className="paymentPage__contents--box-accounts">

@@ -1,9 +1,12 @@
 import { Link } from "react-router-dom";
+import { useAnimation } from "../context/ScrollAnimationContext";
 import HEAD_IMG from "../assets/images/about/pngwing.com (1).png";
 
 export default function AboutHead() {
+  const { registerOnce } = useAnimation();
+
   return (
-    <header className="barHeader">
+    <header className="barHeader scroll-reveal" ref={registerOnce}>
       <div className="barHeader__box box--left">
         <h3>
           <span>hotline</span>

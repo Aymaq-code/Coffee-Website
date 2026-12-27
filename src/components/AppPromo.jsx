@@ -4,10 +4,13 @@ import IMG_8 from "../assets/images/blog/img8.png";
 import IMG_9 from "../assets/images/blog/img9.png";
 import DOW_SVG from "../assets/images/blog/download-svg.svg";
 import Button from "./Buttom";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function AppPromo() {
+  const { registerOnce } = useAnimation();
+
   return (
-    <div className="appPromo">
+    <div className="appPromo scroll-reveal" ref={registerOnce}>
       <div className="appPromo__contents">
         <div className="appPromo__contents--text">
           <h2>Start Ordering Now – Delivery Has Never Been Easier</h2>

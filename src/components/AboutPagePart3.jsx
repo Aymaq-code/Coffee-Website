@@ -11,7 +11,7 @@ export default function AboutSection3() {
       <img src={SHK_6} alt="img14" className="aboutPagePart3__img-14" />
       <img src={SHK_6} alt="img15" className="aboutPagePart3__img-15" />
 
-      <div className="container" ref={registerOnce}>
+      <div className="container scroll-reveal" ref={registerOnce}>
         <div className="aboutPagePart3__contents">
           <div className="aboutPagePart3__contents-left"></div>
           <div className="aboutPagePart3__contents-right">

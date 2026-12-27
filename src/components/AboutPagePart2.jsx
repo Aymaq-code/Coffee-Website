@@ -15,7 +15,7 @@ export default function AboutPagePart2() {
       <img src={SHK_3} alt="bg-shape-3" className="aboutPagePart2__img-3" />
 
       <div className="container">
-        <div className="aboutPagePart2__contents" ref={registerOnce}>
+        <div className="aboutPagePart2__contents scroll-reveal" ref={registerOnce}>
           <div className="aboutPagePart2__contents-left">
             <h2>Kabul Coffee</h2>
             <h3>An Authentic Coffee Experience</h3>

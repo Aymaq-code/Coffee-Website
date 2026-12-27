@@ -8,7 +8,16 @@ export function ScrollAnimationProvider({ children }) {
   // returns a ref-callback you can pass directly to any element
   const registerOnce = useMemo(() => {
     return (node) => {
-      if (!node) return; // ref cleared on unmount
+      if (!node || node.classList.contains("in-view-once")) return;
+
+      if (
+        !("IntersectionObserver" in window) ||
+        window.matchMedia?.("(prefers-reduced-motion: reduce)").matches
+      ) {
+        node.classList.add("in-view-once");
+        return;
+      }
+
       const observer = new IntersectionObserver(
         ([entry], obs) => {
           if (entry.isIntersecting) {
@@ -16,7 +25,7 @@ export function ScrollAnimationProvider({ children }) {
             obs.unobserve(node); // one-and-done
           }
         },
-        { threshold: 0.1 }
+        { threshold: 0.05 }
       );
       observer.observe(node);
     };

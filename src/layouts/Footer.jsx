@@ -1,104 +1,86 @@
-import Button from "../components/Buttom";
+import { Link } from "react-router-dom";
+import { useAnimation } from "../context/ScrollAnimationContext";
+import Logo from "./Logo";
+
+const openingHours = [
+  ["Saturday", "09:00 – 21:00"],
+  ["Sunday", "09:00 – 21:00"],
+  ["Monday", "09:00 – 21:00"],
+  ["Tuesday", "09:00 – 21:00"],
+  ["Wednesday", "09:00 – 21:00"],
+  ["Thursday", "09:00 – 21:00"],
+  ["Friday", "11:00 – 18:00"],
+];
+
+const footerLinks = [
+  ["Home", "/"],
+  ["Coffee menu", "/menu"],
+  ["Our story", "/about"],
+  ["Journal", "/blog"],
+  ["Contact", "/contact"],
+  ["Reserve a table", "/reserve"],
+];
 
 export default function Footer() {
-  const date = new Date();
-  const currentDate = date.getFullYear();
-
-  console.log(currentDate);
+  const { registerOnce } = useAnimation();
+  const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="footerMain">
-      <div className="footerMain__left">
-        <div className="footerMain__left-text">
-          <h3>Follow</h3>
+    <footer className="footerMain scroll-reveal" ref={registerOnce}>
+      <div className="footerMain__inner">
+        <div className="footerMain__brand">
+          <Logo />
           <p>
-            Stay updated with our latest brews, special offers, and coffee
-            events. Join our community for all things Kabul Coffee!
+            Thoughtfully brewed coffee and a warm welcome, right here in Kabul.
+            Make yourself at home.
           </p>
-        </div>
-        <div className="footerMain__left-input">
-          <input type="text" placeholder="Enter Your Email.." />
-          <Button type={"secondary"}>join</Button>
-        </div>
-        <div className="footerMain__left-socials">
           <a
-            href="https://www.facebook.com/yourprofile"
+            className="footerMain__directions"
+            href="https://maps.google.com/?q=Ansari+Square,+Kabul,+Afghanistan"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Facebook"
           >
-            <i className="fa fa-facebook"></i>
-          </a>
-          <a
-            href="https://www.facebook.com/share/178enq4ukC/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="WhatsApp"
-          >
-            <i className="fa fa-whatsapp"></i>
-          </a>
-          <a
-            href="https://github.com/Aymaq-code"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-          >
-            <i className="fa fa-github"></i>
-          </a>
-          <a
-            href="https://www.linkedin.com/in/abdul-rashid-aymaq-3854a435a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app "
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-          >
-            <i className="fa fa-linkedin"></i>
+            Get directions <span aria-hidden="true">↗</span>
           </a>
         </div>
-      </div>
-      <div className="footerMain__center">
-        <div className="footerMain__center-text">
-          <h3>Houres</h3>
+
+        <nav className="footerMain__nav" aria-label="Footer navigation">
+          <h2 className="footerMain__heading">Explore</h2>
           <ul>
-            <li>
-              <span>Saturday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Sunday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Monday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Tuesday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Wednesday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Thursday:</span> <span>9.00 - 21.00</span>
-            </li>
-            <li>
-              <span>Friday:</span> <span>11.00 - 18.00</span>
-            </li>
+            {footerLinks.map(([label, path]) => (
+              <li key={path}>
+                <Link to={path}>{label}</Link>
+              </li>
+            ))}
           </ul>
-        </div>
-      </div>
-      <div className="footerMain__right">
-        <h3>Contact</h3>
+        </nav>
 
-        <p>
-          <span>
-            Ansari square opposite to Kabul city center, Kabul Afghanistan
-          </span>
-          <span>Phone: +93 708 760 475</span>
-          <span>Email: rashidaymaq1994@gmail.com</span>
-        </p>
+        <section className="footerMain__hours" aria-labelledby="footer-hours">
+          <h2 className="footerMain__heading" id="footer-hours">Opening hours</h2>
+          <ul>
+            {openingHours.map(([day, hours]) => (
+              <li key={day}>
+                <span>{day}</span>
+                <span>{hours}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <address className="footerMain__contact">
+          <h2 className="footerMain__heading">Come say hello</h2>
+          <p>Ansari Square, opposite Kabul City Center, Kabul, Afghanistan</p>
+          <a href="tel:+93708760475">+93 708 760 475</a>
+          <a href="mailto:rashidaymaq1994@gmail.com">
+            rashidaymaq1994@gmail.com
+          </a>
+        </address>
       </div>
 
-      <p className="footerMain__copyRight">
-        © {currentDate} Free Abdul Rashid AYMAQ - Frondend web developer. All
-        rights reserved.
-      </p>
+      <div className="footerMain__bottom">
+        <p>© {currentYear} Kabul Coffee. All rights reserved.</p>
+        <a href="#root">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
     </footer>
   );
 }

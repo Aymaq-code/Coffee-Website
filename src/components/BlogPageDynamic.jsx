@@ -3,9 +3,11 @@ import { useCoffee } from "../context/CoffeeContext";
 import AppPromo from "./AppPromo";
 import Categories from "./Categories";
 import RecentPosts from "./RecentPosts";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function BlogPageDynamic() {
   const { blog, readMore, handleReadMore } = useCoffee();
+  const { registerOnce } = useAnimation();
   const { pageNo } = useParams();
 
   //   if (blog.length === 0) return <EmptyMsg />;
@@ -24,7 +26,7 @@ export default function BlogPageDynamic() {
       <div className="blogPages__contents">
         <div className="blogPages__contents__left">
           {currentPosts.map((details) => (
-            <div className="blogPages__contents__left-box " key={details.id}>
+            <div className="blogPages__contents__left-box scroll-reveal" key={details.id} ref={registerOnce}>
               <div className="blogPages__contents__left-box--image">
                 <img src={details.image} alt="img2" />
               </div>
@@ -49,7 +51,7 @@ export default function BlogPageDynamic() {
           <Categories />
         </div>
 
-        <div className="pagination">
+        <div className="pagination scroll-reveal" ref={registerOnce}>
           {currentPage > 1 && (
             <>
               <NavLink

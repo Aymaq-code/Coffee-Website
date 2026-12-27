@@ -1,8 +1,12 @@
+import { useAnimation } from "../context/ScrollAnimationContext";
+
 export default function AboutPagePart1() {
+  const { registerOnce } = useAnimation();
+
   return (
     <div className="aboutPagePart1">
       <div className="container">
-        <div className="aboutPagePart1__contents">
+        <div className="aboutPagePart1__contents scroll-reveal" ref={registerOnce}>
           <div className="aboutPagePart1__contents-left">
             <h2>Our Story</h2>
             <p>

@@ -6,10 +6,10 @@ import Navigation from "../layouts/Navigation";
 export default function Contact() {
   const { registerOnce } = useAnimation();
   return (
-    <div className="contactPage" ref={registerOnce}>
+    <div className="contactPage">
       <Navigation />
       <div className="contactPage__contents">
-        <div className="contactPage__contents-form">
+        <div className="contactPage__contents-form scroll-reveal" ref={registerOnce}>
           <div className="head">
             <h3>Contact With Us</h3>
             <h2>We’re Here to Answer Your Questions</h2>
@@ -26,7 +26,7 @@ export default function Contact() {
 
           <Button type="secondary">Send A Message</Button>
         </div>
-        <div className="contactPage__contents-map">
+        <div className="contactPage__contents-map scroll-reveal" ref={registerOnce}>
           <iframe
             src="https://maps.google.com/maps?q=34.5328622,69.1653065&z=15&output=embed"
             width="100%"
@@ -35,7 +35,7 @@ export default function Contact() {
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"></iframe>
         </div>
-        <div className="contactPage__contents-details">
+        <div className="contactPage__contents-details scroll-reveal" ref={registerOnce}>
           <div className="card card-1 ">
             <svg
               viewBox="0 0 24 24"
@@ -124,7 +124,7 @@ export default function Contact() {
             </p>
           </div>
         </div>
-        <div className="contactPage__contents-slide" ref={registerOnce}>
+        <div className="contactPage__contents-slide scroll-reveal" ref={registerOnce}>
           <div className="contents">
             <h3>get started</h3>
             <h1>Join thousands of happy coffee lovers</h1>

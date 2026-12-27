@@ -1,11 +1,9 @@
 import { useNavigate } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 import { useAuth } from "../context/AuthProvider";
-
 import Button from "./Buttom";
-import ORDER_SVG from "../assets/images/menu/order.svg";
-
 import { useCoffee } from "../context/CoffeeContext";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function MenuList() {
   const navigate = useNavigate();
@@ -13,6 +11,7 @@ export default function MenuList() {
   const { isAuthenticated } = useAuth();
 
   const { menus } = useCoffee();
+  const { registerOnce } = useAnimation();
 
   function handleAddToCart(e, coff) {
     e.preventDefault();
@@ -27,7 +26,10 @@ export default function MenuList() {
   }
 
   return (
-    <section className="menu_coffeeLists" aria-label="Coffee menu items">
+    <section
+      className="menu_coffeeLists scroll-reveal"
+      aria-label="Coffee menu items"
+      ref={registerOnce}>
       {menus.map((coff) => (
         <article className="menu_coffeeLists-card" key={coff.id}>
           <h2 className="coffeeName">{coff.coffeeName}</h2>
@@ -48,12 +50,11 @@ export default function MenuList() {
             </div>
           )}
 
-          <Button type="orderBtn">
-            <img
-              src={ORDER_SVG}
-              alt="Add to cart"
-              onClick={(e) => handleAddToCart(e, coff)}
-            />
+          <Button
+            type="orderBtn"
+            onClick={(e) => handleAddToCart(e, coff)}
+            className="orderBtn">
+            Add+
           </Button>
 
           <span className="price">${coff.price.toFixed(2)}</span>

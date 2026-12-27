@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useReducer } from "react";
+import { createContext, useCallback, useContext, useEffect, useReducer } from "react";
 
 const CoffeeContext = createContext();
 
@@ -56,9 +56,8 @@ function CoffeeProvider({ children }) {
     async function fetchData() {
       dispatch({ type: "loading" });
       try {
-        const res = await fetch(
-          "https://coffee-website-u1g6.onrender.com/db.json"
-        );
+        const res = await fetch(`${import.meta.env.BASE_URL}db.json`);
+        if (!res.ok) throw new Error("Could not load cafe data");
         const data = await res.json();
 
         // از این action type استفاده کنید
@@ -74,13 +73,13 @@ function CoffeeProvider({ children }) {
     fetchData();
   }, []);
 
-  function handleReadMore() {
+  const handleReadMore = useCallback(() => {
     dispatch({ type: "TOGGLE_READ_MORE" });
-  }
+  }, []);
 
-  const toggleMenu = () => dispatch({ type: "TOGGLE_MENU" });
+  const toggleMenu = useCallback(() => dispatch({ type: "TOGGLE_MENU" }), []);
 
-  const closeMenu = () => dispatch({ type: "CLOSE_MENU" });
+  const closeMenu = useCallback(() => dispatch({ type: "CLOSE_MENU" }), []);
 
   return (
     <CoffeeContext.Provider

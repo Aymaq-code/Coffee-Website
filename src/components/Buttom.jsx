@@ -1,3 +1,7 @@
-export default function Button({ children, type }) {
-  return <button className={`btn ${type}`}>{children}</button>;
+export default function Button({ children, type = "primary", ...props }) {
+  return (
+    <button className={`btn ${type}`} {...props}>
+      {children}
+    </button>
+  );
 }

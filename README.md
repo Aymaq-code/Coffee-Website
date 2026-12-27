@@ -6,17 +6,26 @@ A responsive coffee shop website for Kabul Coffee. Browse the menu, learn about 
 
 ## Screenshots
 
-### Home ![Screenshot](/src/assets/screenshots/home.png)
+### Home
+![Home page screenshot](./src/assets/screenshots/home.png)
 
-### Menu ![Screenshot](/src/assets/screenshots/menu.png)
+### Menu
+![Menu page screenshot](./src/assets/screenshots/menu.png)
 
-### Journal ![Screenshot](/src/assets/screenshots/blog.png)
+### Journal
+![Journal page screenshot](./src/assets/screenshots/blog.png)
 
-### Home landing page ![Screenshot](/src/assets/screenshots/homeLandingPage.png)
+### Home landing page
+![Home landing page screenshot](./src/assets/screenshots/homeLandingPage.png)
 
-### Reserve ![Screenshot](/src/assets/screenshots/homeLandingPage.png)
+### Reservation
+![Reservation page screenshot](./src/assets/screenshots/reserve.png)
 
-### Cart ![Screenshot](/src/assets/screenshots/cart.png)
+### Cart
+![Cart page screenshot](./src/assets/screenshots/cart.png)
+
+### Sign in
+![Sign-in page screenshot](./src/assets/screenshots/aymaq-code.github.io_Coffee-Website_login.png)
 
 ## Features
 

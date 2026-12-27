@@ -7,13 +7,8 @@ export default function MenuPage() {
   return (
     <div className="menuPage">
       <Navigation />
-      <main
-        style={{
-          maxWidth: "1300px",
-          margin: "3rem auto",
-        }}
-      >
-        <MenuHead />
+      <MenuHead />
+      <main className="menuPage__main">
         <MenuList />
       </main>
       <Footer />

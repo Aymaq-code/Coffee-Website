@@ -1,12 +1,15 @@
-import Button from "./Buttom";
+import { Link } from "react-router-dom";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function MenuHead() {
+  const { registerOnce } = useAnimation();
+
   return (
-    <div className="menu__head">
+    <header className="menu__head scroll-reveal" ref={registerOnce}>
       <div className="menu__head-text">
+        <span className="menu__head-eyebrow">Kabul Coffee · The menu</span>
         <h1>
           <span>Kabul Coffee</span>
-          <br />
           <span>Brewing warmth in every cup</span>
         </h1>
         <p>
@@ -14,31 +17,10 @@ export default function MenuHead() {
           smiles. Every cup at Kabul Coffee tells a story — come sip yours with
           us.
         </p>
+        <Link className="menu__head-cta" to="/reserve">
+          Find your table <span aria-hidden="true">↗</span>
+        </Link>
       </div>
-      <footer className="menu__head-footer">
-        <div className="menu__head-footer--left">
-          <a href="#" aria-label="Facebook">
-            <i className="fa fa-facebook"></i>
-          </a>
-          <a href="#" aria-label="WhatsApp">
-            <i className="fa fa-whatsapp"></i>
-          </a>
-          <a href="#" aria-label="GitHub">
-            <i className="fa fa-github"></i>
-          </a>
-          <a href="#" aria-label="LinkedIn">
-            <i className="fa fa-linkedin"></i>
-          </a>
-        </div>
-        <div className="menu__head-footer--right">
-          <Button type="join">Join</Button>
-          <input
-            type="email"
-            placeholder="Enter your email"
-            aria-label="Email for newsletter"
-          />
-        </div>
-      </footer>
-    </div>
+    </header>
   );
 }

@@ -8,8 +8,10 @@ import EYE_CLOSE from "../assets/images/logIn/eye-closed.svg";
 import EYE_OPEN from "../assets/images/logIn/eye-open.svg";
 import AppPromo from "../components/AppPromo";
 import Footer from "../layouts/Footer";
+import { useAnimation } from "../context/ScrollAnimationContext";
 
 export default function LogInPage() {
+  const { registerOnce } = useAnimation();
   const [isEyeOpen, setIsEyeOpen] = useState(false);
   const [email, setEmail] = useState("user@example.com");
   const [password, setPassword] = useState("aymaq");
@@ -55,7 +57,7 @@ export default function LogInPage() {
       <Navigation />
 
       <div className="logInPage__contents">
-        <div className="logInPage__contents-form">
+        <div className="logInPage__contents-form scroll-reveal" ref={registerOnce}>
           <h3>Login</h3>
 
           {loginError && <div className="error-message">{loginError}</div>}

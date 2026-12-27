@@ -52,7 +52,6 @@ export default function ReservePage() {
     setErrors(newErrors);
 
     if (Object.keys(newErrors).length === 0) {
-      console.log("Form submitted:", formData);
       alert("Booking successful!");
     }
   }
@@ -61,7 +60,7 @@ export default function ReservePage() {
     <div className="reservePage">
       <Navigation />
 
-      <div className=" container reservePage__part1" ref={registerOnce}>
+      <div className=" container reservePage__part1 scroll-reveal" ref={registerOnce}>
         <div className="reservePage__part1-contents">
           <div className="left">
             <img className="left__img1" src={IMG_1} alt="img-1" />
@@ -86,7 +85,7 @@ export default function ReservePage() {
         </div>
       </div>
 
-      <div className="reservePage__part2" ref={registerOnce}>
+      <div className="reservePage__part2 scroll-reveal" ref={registerOnce}>
         <div className="contents">
           <div className="contents__titles">
             <h3>reservation</h3>
@@ -192,7 +191,7 @@ export default function ReservePage() {
         </div>
       </div>
 
-      <div className="reservePage__part3" ref={registerOnce}>
+      <div className="reservePage__part3 scroll-reveal" ref={registerOnce}>
         <div className="reservePage__part3-contents">
           <h1>
             PRIVATE <span>DINING</span> & <span>EVENTS</span>
