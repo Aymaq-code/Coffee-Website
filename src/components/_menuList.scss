@@ -1,3 +1,5 @@
+@use "../sass/abstracts" as *;
+
 .menu_coffeeLists {
   @include container;
   margin: 4rem auto;
@@ -8,6 +10,70 @@
   gap: 10px;
   @media screen and (max-width: 1800px) {
     gap: 15px;
+  }
+
+  .menu_coffeeLists {
+    max-width: 1380px;
+    margin: 4rem auto 10rem;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+
+    &-card {
+      height: 440px;
+      border: 1px solid #b58751;
+      border-radius: 20px;
+      background: linear-gradient(145deg, #eecfb4 0%, #d9b18d 58%, #c49a73 100%);
+      padding: 3rem;
+      overflow: hidden;
+
+      &::before { display: none; }
+      .coffeeName { color: #3e1b0a; text-align: left; letter-spacing: 1px; font-size: 2.5rem; }
+      .original { color: #70472c; margin-top: 0.5rem; }
+      .description { color: #5e4635; min-height: 6rem; }
+      .coffeeImg {
+        height: 190px;
+        width: 70%;
+        object-fit: contain;
+        margin: 2rem auto 0;
+        position: relative;
+        z-index: 1;
+        transition: transform 0.35s ease;
+      }
+      &:hover .coffeeImg { transform: translateY(-8px) scale(1.03); }
+      .discounted {
+        top: 22px;
+        right: 22px;
+        width: auto;
+        height: auto;
+        border-radius: 999px;
+        padding: 0.7rem 1.2rem;
+        background: #8c5c3d;
+        line-height: 1;
+        opacity: 1;
+        font-size: 1.2rem;
+        span { font-size: 1.2rem; }
+      }
+      .price { left: 3rem; bottom: 2.5rem; color: #3e1b0a; font-weight: 800; }
+    }
+    .orderBtn {
+      right: 2.5rem;
+      bottom: 2rem;
+      width: 5.2rem;
+      height: 5.2rem;
+      border-radius: 50%;
+      background: #3e1b0a;
+    }
+  }
+
+  @media (max-width: 1000px) {
+    .menu_coffeeLists { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 620px) {
+    .menuPage__main { padding: 0 1.6rem; }
+    .menu_coffeeLists { grid-template-columns: 1fr; }
   }
   &-card {
     position: relative;

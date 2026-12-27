@@ -1,9 +1,7 @@
+@use "../sass/abstracts" as *;
+
 .blogPage {
-  background-image: linear-gradient(
-    180deg,
-    $coffee-bg-dark 0%,
-    $coffee-neutral-medium 20%,
-    $coffee-neutral-medium 100%,
-    $coffee-accent-blue 100%
-  );
+  min-height: 100vh;
+  background: $gradient-blog;
+  color: $coffee-text-light;
 }

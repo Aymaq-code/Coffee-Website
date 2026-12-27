@@ -15,8 +15,8 @@ $coffee-accent-cream: #f1ebe7;
 $coffee-accent-warm: #eecfb4;
 
 // Background colors
-$coffee-bg-dark: #3b2f2f;
-$coffee-bg-darker: #2f3027;
+$coffee-bg-dark: #60432f;
+$coffee-bg-darker: #4b3020;
 
 // Semantic colors
 $coffee-success: #4caf50;
@@ -32,21 +32,18 @@ $coffee-text-dark: #000000;
 
 // SHADOW
 $shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
-$shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+$shadow-md:
+  0 4px 6px -1px rgba(0, 0, 0, 0.1),
   0 2px 4px -1px rgba(0, 0, 0, 0.06);
-$shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+$shadow-lg:
+  0 10px 15px -3px rgba(0, 0, 0, 0.1),
   0 4px 6px -2px rgba(0, 0, 0, 0.05);
-$shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+$shadow-xl:
+  0 20px 25px -5px rgba(0, 0, 0, 0.1),
   0 10px 10px -5px rgba(0, 0, 0, 0.04);
 $shadow-coffee: 0px 2px 10px 0px rgba(39, 31, 31, 0.3);
 
 // Gradients
-$gradient-coffee: linear-gradient(
-  200deg,
-  $coffee-bg-darker 5%,
-  $coffee-accent-warm 100%,
-  $coffee-bg-darker 100%
-);
 $gradient-cream: linear-gradient(
   135deg,
   $coffee-accent-cream 0%,
@@ -57,6 +54,17 @@ $gradient-dark: linear-gradient(
   $coffee-bg-dark 0%,
   $coffee-bg-darker 100%
 );
+$gradient-page: linear-gradient(
+  135deg,
+  #4a3223 0%,
+  #65472f 52%,
+  #79583b 100%
+);
+$gradient-home: $gradient-page;
+$gradient-menu: $gradient-page;
+$gradient-blog: $gradient-page;
+$gradient-contact: $gradient-page;
+$gradient-coffee: $gradient-page;
 
 // Border
 $border-radius-sm: 0.25rem;

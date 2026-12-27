@@ -1,6 +1,15 @@
+@use "../sass/abstracts" as *;
+
 .menuPage {
-  background: $gradient-coffee;
+  background: $gradient-menu;
   min-height: 100vh;
+  color: $coffee-text-light;
+
+  &__main {
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 0 4rem;
+  }
 
   &_cnt {
     margin: 6rem auto;

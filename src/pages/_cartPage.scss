@@ -1,9 +1,9 @@
+@use "../sass/abstracts" as *;
+
 .cartPage {
-  background-image: linear-gradient(
-    180deg,
-    $coffee-bg-dark 0%,
-    $coffee-accent-blue 100%
-  );
+  min-height: 100vh;
+  background: $gradient-page;
+  color: $coffee-text-light;
 
   &__contents {
     @include container;

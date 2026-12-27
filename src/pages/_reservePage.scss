@@ -1,5 +1,8 @@
+@use "../sass/abstracts" as *;
+
 .reservePage {
   background: $gradient-coffee;
+  color: $coffee-text-light;
 
   &__part1 {
     position: relative;

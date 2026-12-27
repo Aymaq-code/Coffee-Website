@@ -1,12 +1,16 @@
+@use "../sass/abstracts" as *;
+
 .recentPosts {
   justify-self: right;
   width: 80%;
   border-radius: 30px;
   padding: 2rem;
+  background: #4b3020;
+  border: 1px solid rgba(238, 207, 180, 0.2);
   box-shadow: $shadow-coffee;
 
   h2 {
-    color: $coffee-primary-light;
+    color: $coffee-text-light;
   }
 
   &__contents {
@@ -16,7 +20,9 @@
       padding: 2rem 0;
 
       a {
+        color: $coffee-accent-cream;
         font-size: 1.7rem;
+        &:hover { color: $coffee-accent-warm; }
       }
     }
   }

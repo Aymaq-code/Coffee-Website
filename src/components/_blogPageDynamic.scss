@@ -1,3 +1,5 @@
+@use "../sass/abstracts" as *;
+
 .blogPages {
   padding: 2rem;
 
@@ -13,6 +15,8 @@
       &-box {
         border-radius: 34px;
         overflow: hidden;
+        border: 1px solid rgba(238, 207, 180, 0.2);
+        background: #4b3020;
         box-shadow: $shadow-xl;
         &--image {
           img {
@@ -22,11 +26,12 @@
         }
 
         &--text {
+          background: #4b3020;
           padding: 3rem 4rem;
           transition: all 0.3s ease;
           .time {
             font-size: 1.5rem;
-            color: $coffee-text-dark;
+            color: $coffee-accent-cream;
             letter-spacing: 1px;
             display: flex;
             justify-content: left;
@@ -39,7 +44,7 @@
             }
           }
           .title {
-            color: $coffee-neutral-dark;
+            color: $coffee-text-light;
             font-size: 2.5rem;
             letter-spacing: 1px;
             line-height: 3.5rem;
@@ -48,7 +53,7 @@
           .details,
           .readMore {
             p {
-              color: $coffee-primary-dark;
+              color: #e0cdbc;
               letter-spacing: 1px;
               text-transform: none;
               font-size: 1.6rem;
@@ -62,13 +67,13 @@
             height: auto;
           }
           .readMoreBtn {
-            color: $coffee-primary-light;
+            color: $coffee-accent-warm;
             font-size: 1.4rem;
             cursor: pointer;
           }
 
           &:hover {
-            background-color: $coffee-accent-warm;
+            background-color: #5b3b27;
           }
         }
       }
@@ -85,7 +90,7 @@
       a {
         border: 1px solid $coffee-primary;
         font-size: 1.5rem;
-        color: $coffee-text-primary;
+        color: $coffee-accent-cream;
         width: 40px;
         height: 40px;
         border-radius: 50%;
@@ -94,7 +99,7 @@
         transition: all 0.3s ease;
 
         &:hover {
-          background-color: $coffee-accent-warm;
+          background-color: #5b3b27;
         }
         &::after {
           background-color: transparent;

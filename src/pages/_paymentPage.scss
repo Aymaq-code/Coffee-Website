@@ -1,5 +1,9 @@
+@use "../sass/abstracts" as *;
+
 .paymentPage {
-  background: linear-gradient(180deg, #3b2f2f, rgb(190, 199, 211));
+  min-height: 100vh;
+  background: $gradient-page;
+  color: $coffee-text-light;
 
   &__contents {
     @include container;
@@ -27,7 +31,7 @@
         letter-spacing: 1px;
         font-weight: bold;
         font-size: 1.6rem;
-        color: $coffee-primary-dark;
+        color: $coffee-accent-cream;
       }
 
       input,

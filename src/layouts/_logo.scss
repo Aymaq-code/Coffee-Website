@@ -1,12 +1,40 @@
-.logo {
-  height: 6rem;
-  width: 15rem;
+@use "../sass/abstracts" as *;
 
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  height: 6rem;
+  width: 18rem;
+  color: #fffaf4;
+  text-decoration: none;
   cursor: pointer;
 
   & img {
-    height: 100%;
-    width: 100%;
+    flex: 0 0 auto;
+    width: 5.2rem;
+    height: 5.2rem;
+    object-fit: contain;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+
+    strong {
+      font-size: 1.7rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    small {
+      margin-top: 0.3rem;
+      color: #d9c2aa;
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
   }
 }
 
@@ -15,6 +43,21 @@
     position: absolute;
     left: 20px;
     top: 20px;
+    width: 14rem;
+    height: 5rem;
+
+    & img {
+      width: 4.2rem;
+      height: 4.2rem;
+    }
+
+    &__text strong {
+      font-size: 1.5rem;
+    }
+
+    &__text small {
+      font-size: 0.9rem;
+    }
   }
 }
 @include respond(phone) {
