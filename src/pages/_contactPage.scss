@@ -197,7 +197,7 @@
           rgba($coffee-bg-dark, 0.4),
           rgba($coffee-bg-darker, 0.5)
         ),
-        url("/src/assets/images/contact/contact-img.jpg") no-repeat center/cover;
+        url("../assets/images/contact/contact-img.jpg") no-repeat center/cover;
       .contents {
         padding: 2rem;
         @include flexCenter;

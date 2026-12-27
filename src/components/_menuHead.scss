@@ -1,126 +1,96 @@
-.menu__head {
-  background-image: linear-gradient(
-      to right bottom,
-      rgba($coffee-bg-darker, 0.9),
-      rgba($coffee-bg-darker, 0.8),
-      rgba($coffee-bg-darker, 0.8),
-      rgba($coffee-bg-darker, 0.8),
-      rgba($coffee-bg-darker, 0.9)
-    ),
-    url("/src/assets/images/menu/headImage.jpg");
-  @include container;
-  background-size: cover;
-  background-position: bottom;
-  aspect-ratio: 15 / 5;
+@use "../sass/abstracts" as *;
 
-  @include flexCenter;
-  flex-direction: column;
+.menu__head {
+  display: flex;
+  min-height: clamp(380px, 42vw, 560px);
+  align-items: center;
+  width: 100%;
+  background:
+    linear-gradient(90deg, rgba(31, 23, 18, 0.94) 0%, rgba(31, 23, 18, 0.8) 44%, rgba(31, 23, 18, 0.24) 100%),
+    url("../assets/images/menu/headImage.jpg") center 52% / cover no-repeat;
 
   &-text {
-    max-width: 95rem;
-    text-align: center;
-    margin: 7rem auto;
+    width: 100%;
+    max-width: 1380px;
+    margin: 0 auto;
+    padding: 6rem clamp(2.4rem, 8vw, 12rem);
+    text-align: left;
+  }
 
-    & h1 {
-      line-height: 5.5rem;
-      color: $coffee-text-light;
+  &-eyebrow {
+    display: block;
+    margin-bottom: 2rem;
+    color: #e3b995;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
 
-      & span:nth-child(1) {
-        font-size: 6rem;
-        letter-spacing: 13px;
-      }
+  h1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    color: #fffaf4;
+    line-height: 1;
 
-      & span:nth-child(3) {
-        font-size: 2.5rem;
-        letter-spacing: 4px;
-        text-transform: capitalize;
-      }
+    span:first-child {
+      font-size: clamp(5.5rem, 8vw, 9.5rem);
+      letter-spacing: -0.045em;
     }
 
-    & p {
-      line-height: 2.3rem;
-      margin-top: 5rem;
-      color: $coffee-text-light;
+    span:last-child {
+      color: #e4c5a9;
+      font-family: "treasury", sans-serif;
+      font-size: clamp(2rem, 3vw, 3rem);
+      font-weight: 500;
+      letter-spacing: 0.03em;
     }
   }
 
-  &-footer {
-    position: relative;
-    width: 100%;
-    opacity: 90%;
+  p {
+    max-width: 610px;
+    margin-top: 2.4rem;
+    color: rgba(255, 250, 244, 0.82);
+    font-size: 1.6rem;
+    line-height: 1.8;
+    letter-spacing: 0.015em;
+  }
 
-    &--left {
-      @include flexCenter;
-      position: absolute;
-      bottom: 0;
-      gap: 0 4rem;
-      margin-left: 1rem;
-      margin-bottom: 0.3rem;
-      justify-self: self-start;
+  &-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    padding: 1.3rem 1.8rem;
+    border: 1px solid rgba(255, 250, 244, 0.45);
+    border-radius: 999px;
+    color: #fffaf4;
+    font-size: 1.35rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 
-      & i {
-        font-size: 3rem;
-        color: $coffee-primary-light;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        &:hover {
-          transform: scale(1.2) translateY(-5px);
-          color: $coffee-primary-light;
-        }
-      }
-    }
-    &--right {
-      justify-self: right;
-      display: flex;
-
-      & input {
-        border: none;
-        outline: none;
-        font-size: 1.7rem;
-        padding: 1.4rem 1rem;
-        color: $coffee-primary-light;
-        opacity: 75%;
-        &::placeholder {
-          color: $coffee-text-secondary;
-          font-size: 1.3rem;
-          letter-spacing: 3px;
-        }
-      }
-      button {
-        &:hover {
-          box-shadow: none;
-          transform: none !important;
-        }
-      }
+    &:hover {
+      border-color: #e4c5a9;
+      background: rgba(255, 250, 244, 0.12);
     }
   }
 }
 
-@include respond(phone) {
-  .menu__head-text {
-    max-width: 100%;
-    margin: 3rem auto;
+@media (max-width: 700px) {
+  .menu__head {
+    min-height: 430px;
+    background-position: 58% center;
+    background-image:
+      linear-gradient(90deg, rgba(31, 23, 18, 0.92), rgba(31, 23, 18, 0.68)),
+      url("../assets/images/menu/headImage.jpg");
 
-    & p {
-      line-height: 2.3rem;
-      margin-top: 2.3rem;
-    }
-  }
-  .menu__head-footer {
-    height: 12rem;
+    &-text { padding: 5rem 2.4rem; }
 
-    &--right {
-      width: 100%;
-
-      button {
-        width: 30%;
-      }
-      input {
-        width: 70%;
-      }
-    }
-    &--left {
-      justify-self: center;
+    h1 {
+      span:first-child { font-size: clamp(5rem, 12vw, 7rem); }
+      span:last-child { max-width: 34rem; line-height: 1.3; }
     }
   }
 }

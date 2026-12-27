@@ -1,21 +1,23 @@
+@use "../abstracts" as *;
+
 // typography
 @font-face {
   font-family: primary;
-  src: url("/src/assets/fonts/Marhey-VariableFont_wght.ttf");
+  src: url("../../assets/fonts/Marhey-VariableFont_wght.ttf");
 }
 @font-face {
   font-family: secondary;
-  src: url("/src/assets/fonts/Andika-Regular.ttf");
+  src: url("../../assets/fonts/Andika-Regular.ttf");
 }
 
 @font-face {
   font-family: treasury;
-  src: url("/src/assets/fonts/WinkySans-VariableFont_wght.ttf");
+  src: url("../../assets/fonts/WinkySans-VariableFont_wght.ttf");
 }
 
 @font-face {
   font-family: pacifico;
-  src: url("/src/assets/fonts/Pacifico-Regular.ttf");
+  src: url("../../assets/fonts/Pacifico-Regular.ttf");
 }
 
 h1 {

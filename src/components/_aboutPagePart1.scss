@@ -1,3 +1,5 @@
+@use "../sass/abstracts" as *;
+
 .aboutPagePart1 {
   position: relative;
   top: 0;
@@ -9,7 +11,7 @@
       rgba($coffee-bg-dark, 0.9),
       rgba($coffee-bg-darker, 0.7)
     ),
-    url("/src/assets/images/about/img1.jpg");
+    url("../assets/images/about/img1.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

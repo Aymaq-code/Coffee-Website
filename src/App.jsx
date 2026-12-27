@@ -21,7 +21,7 @@ function App() {
       <CoffeeProvider>
         <CartProvider>
           <ScrollAnimationProvider>
-            <BrowserRouter basename="/">
+            <BrowserRouter basename={import.meta.env.BASE_URL}>
               <Routes>
                 <Route index element={<HomePage />} />
                 <Route path="/menu" element={<MenuPage />} />
