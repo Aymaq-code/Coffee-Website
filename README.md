@@ -1,12 +1,65 @@
-# React + Vite
+# Kabul Coffee
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive coffee shop website for Kabul Coffee. Browse the menu, learn about the coffee bar, read the journal, make a reservation, and manage a shopping cart.
 
-Currently, two official plugins are available:
+**Live website:** [aymaq-code.github.io/Coffee-Website](https://aymaq-code.github.io/Coffee-Website/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Screenshots
 
-## Expanding the ESLint configuration
+Add screenshot file paths or URLs to the empty `src` attributes when they are ready.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Home
+<!-- <img src="" alt="Kabul Coffee home page" width="100%"> -->
+
+### Menu
+<!-- <img src="" alt="Kabul Coffee menu page" width="100%"> -->
+
+### Journal
+<!-- <img src="" alt="Kabul Coffee journal page" width="100%"> -->
+
+## Features
+
+- Responsive home, menu, about, journal, contact, reservation, sign-in, cart, and payment pages
+- Coffee menu cards with product details, pricing, discounts, and cart actions
+- Client-side navigation and reusable page components
+- Coffee-themed visual design, SVG branding, and responsive navigation
+
+## Built with
+
+- React
+- React Router
+- Vite
+- Sass
+
+## Getting started
+
+### Requirements
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+### Install and run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Vite prints the local development URL in the terminal.
+
+### Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Deployment
+
+The site is published with GitHub Pages at `/Coffee-Website/`. To build and publish the `dist` folder to the `gh-pages` branch, run:
+
+```bash
+npm run deploy
+```
+
+This command requires GitHub push access to the repository.
