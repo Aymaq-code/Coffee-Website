@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kabul Coffee</title>
+  </head>
+  <body>
+    <script>
+      const redirectPath =
+        window.location.pathname + window.location.search + window.location.hash;
+      window.location.replace(
+        `/Coffee-Website/?redirect=${encodeURIComponent(redirectPath)}`,
+      );
+    </script>
+  </body>
+</html>
