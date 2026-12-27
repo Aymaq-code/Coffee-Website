@@ -6,7 +6,7 @@
       "description": "A rich, concentrated shot of coffee with a strong flavor.",
       "origin": "Italy",
       "bestTime": "Morning energy boost",
-      "image": "https://i.ibb.co/yFQd6Xpk/Espresso.png",
+      "image": "https://i.postimg.cc/c4MzbxMh/image.webp",
       "discount": 30,
       "price": 2
     },
@@ -16,7 +16,7 @@
       "description": "Espresso diluted with hot water, smoother and milder in taste.",
       "origin": "Italy (WWII American soldiers)",
       "bestTime": "Mid-morning or afternoon",
-      "image": "https://i.ibb.co/dw6hRGPQ/americano-Photoroom.png",
+      "image": "https://i.postimg.cc/cLFbdFzf/image.webp",
       "discount": 15,
       "price": 1
     },
@@ -26,7 +26,7 @@
       "description": "Espresso mixed with steamed milk and topped with light foam.",
       "origin": "Italy",
       "bestTime": "Late morning",
-      "image": "https://i.ibb.co/My7BHf59/Latte-Photoroom.png",
+      "image": "https://i.postimg.cc/B6LyY2M1/image.webp",
       "discount": 25,
       "price": 1.5
     },
@@ -36,7 +36,7 @@
       "description": "Equal parts espresso, steamed milk, and milk foam.",
       "origin": "Italy",
       "bestTime": "Breakfast or mid-morning",
-      "image": "https://i.ibb.co/5gBFWmHN/Cappuccino-Photoroom.png",
+      "image": "https://i.postimg.cc/PJn6S9CS/image.webp",
       "discount": 50,
       "price": 1
     },
@@ -46,7 +46,7 @@
       "description": "Espresso marked with a small amount of milk or foam.",
       "origin": "Italy",
       "bestTime": "After meals",
-      "image": "https://i.ibb.co/qqdVGTs/Macchiato.png",
+      "image": "https://i.postimg.cc/MH09N5Rf/image.webp",
       "discount": 50,
       "price": 3
     },
@@ -56,7 +56,7 @@
       "description": "Espresso mixed with chocolate syrup and steamed milk.",
       "origin": "Yemen (Mocha Port), modern form from Italy/USA",
       "bestTime": "Afternoon treat",
-      "image": "https://i.ibb.co/h1sxwXhV/Mocha.png",
+      "image": "https://i.postimg.cc/NfYJmhqm/image.webp",
       "discount": 50,
       "price": 2.3
     },
@@ -66,7 +66,7 @@
       "description": "Espresso with smooth, velvety steamed milk and no foam.",
       "origin": "Australia or New Zealand",
       "bestTime": "Morning or brunch",
-      "image": "https://i.ibb.co/B2VwWQSr/Flat-White.png",
+      "image": "https://i.postimg.cc/dtBW9WwX/image.webp",
       "discount": 25,
       "price": 4
     },
@@ -76,7 +76,7 @@
       "description": "Slow-brewed coffee made with cold water for a smooth taste.",
       "origin": "Japan (modern popularity in USA)",
       "bestTime": "Hot days or on-the-go",
-      "image": "https://i.ibb.co/4nsKTBZ8/Cold-Brew.png",
+      "image": "https://i.postimg.cc/VkkKZjNC/image.webp",
       "discount": 50,
       "price": 1.5
     },
@@ -86,7 +86,7 @@
       "description": "Strong, unfiltered coffee boiled in a small pot (cezve).",
       "origin": "Turkey/Ottoman Empire",
       "bestTime": "After meals or with dessert",
-      "image": "https://i.ibb.co/Wv2NnmTL/Turkish-Coffee.png",
+      "image": "https://i.postimg.cc/htZpkfJZ/image.webp",
       "discount": 10,
       "price": 2
     }
